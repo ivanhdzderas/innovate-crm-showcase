@@ -56,7 +56,7 @@ Small businesses (real estate agents, local shops, workshops) sell through Whats
 
 ## Status
 
-In use for my own businesses first, then offered to other small businesses through **Innovate**.
+Being rolled out for my own businesses first, then offered to other small businesses through **Innovate**.
 
 ---
 
